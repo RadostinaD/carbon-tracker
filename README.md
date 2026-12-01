@@ -1,5 +1,3 @@
-# carbon-tracker
-
 A .NET (C#, WPF) application that compares **value types (`struct`)** and **reference types (`class`)**
 through a carbon footprint calculator (CO₂e = amount × emission factor).
 Course project for *Programming Environments*, Technical University of Sofia.
