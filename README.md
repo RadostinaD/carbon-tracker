@@ -1,3 +1,9 @@
-Курсова работа на тема "Сравнение на стойностни и референтни типове в .NET чрез система за проследяване на въглероден отпечатък" 
-по дисциплина "Програмни среди" 
-Радостина Димитрова №121223062 Група: 39А 
+# carbon-tracker
+
+A .NET (C#, WPF) application that compares **value types (`struct`)** and **reference types (`class`)**
+through a carbon footprint calculator (CO₂e = amount × emission factor).
+Course project for *Programming Environments*, Technical University of Sofia.
+
+**Tests:** copy semantics, performance on large datasets, memory usage and Garbage Collector impact.
+
+**Structure:** `Models` (class vs struct), `Services` (calculator and test scenarios), `ViewModels`, WPF UI.
